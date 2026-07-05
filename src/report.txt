@@ -1,0 +1,48 @@
+# ===============================================
+
+# Manufacturing Quality Analysis Report
+
+# ===============================================
+
+# /Date Generated = 05/07/2026
+# Dataset size = 1000
+
+# ===============================================
+
+# General Information
+
+# ----- Statistics -----
+# Mean: 507.62715000000003
+# Median: 506.43
+# Maximum: 999.64
+# Minimum: 10.22
+# Standard Deviation: 289.6236145535867
+# Variance: 83881.83810708458
+
+# ===============================================
+
+# Defect Analysis
+
+# defect_location
+
+# Surface      353 Most common defects
+# Component    326
+# Internal     321 Least common defects
+
+
+# defect_type
+
+# Structural    352
+# Functional    339
+# Cosmetic      309
+
+# severity
+
+# Minor       358
+# Critical    333
+# Moderate    309
+
+# inspection_method
+# Manual Testing       352
+# Visual Inspection    351
+# Automated Testing    297
